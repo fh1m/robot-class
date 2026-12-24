@@ -36,7 +36,7 @@ It collects nothing, stores nothing and has no accounts. It's a page.
 
 I taught a class or two at The Tech Academy, then life got busy. In July 2026 I wrote the course down as a small app, with points and badges and streaks ([`first-version/`](first-version)).
 
-It had a "logic simulator". You chose a sensor, a rule and an output, pressed Run, and it printed a sentence asking you to predict what would happen. Then nothing happened. **I'd written a lesson about guessing first and forgotten to put in anything to guess about.** So in December I took out the points and put in five things you can break.
+It had a "logic simulator". You chose a sensor, a rule and an output, pressed Run, and it printed a sentence asking you to predict what would happen. Then nothing happened. **I'd written a lesson about guessing first and forgotten to put in anything to guess about.** So in December the points came out, and a coding agent (Claude) rebuilt the page round five things you can break. The lessons and the exam questions are still the ones I wrote.
 
 I haven't tried this version on a room of ten-year-olds. If you do, I'd love to know what they broke that I hadn't thought of.
 
