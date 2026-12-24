@@ -1,0 +1,259 @@
+:root {
+  --bg: #0b1020;
+  --card: #121933;
+  --text: #e8edff;
+  --muted: #9fb0ff;
+  --accent: #58d4ff;
+  --accent2: #85ffbe;
+  --warn: #ffd166;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: radial-gradient(circle at top, #15204a, var(--bg) 45%);
+  color: var(--text);
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid #2a3466;
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(8px);
+  background: rgba(11, 16, 32, 0.9);
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+.subtitle {
+  color: var(--muted);
+  margin-top: 0.2rem;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.card {
+  background: linear-gradient(160deg, rgba(18, 25, 51, 0.95), rgba(20, 31, 67, 0.85));
+  border: 1px solid #2b3975;
+  border-radius: 14px;
+  padding: 1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.dashboard {
+  grid-column: span 2;
+}
+
+.stats {
+  margin-top: 0.7rem;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(80px, 1fr));
+  gap: 0.6rem;
+}
+
+.stats div {
+  background: #0f1735;
+  border: 1px solid #35478d;
+  border-radius: 10px;
+  padding: 0.6rem;
+  text-align: center;
+}
+
+.stats span {
+  display: block;
+  font-weight: 700;
+  font-size: 1.35rem;
+  color: var(--accent2);
+}
+
+.stats small {
+  color: var(--muted);
+}
+
+.hint {
+  margin-top: 0.7rem;
+  color: var(--warn);
+}
+
+.grid {
+  margin-top: 0.8rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.7rem;
+}
+
+.module {
+  background: #0f1734;
+  border: 1px solid #2e3d80;
+  border-radius: 10px;
+  padding: 0.8rem;
+}
+
+.module .tagline {
+  margin-top: 0.4rem;
+  color: var(--muted);
+}
+
+.module .mini {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
+
+button, select, input, textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  margin-top: 0.6rem;
+  border: none;
+  background: linear-gradient(90deg, #2dc8ff, #61f9c2);
+  color: #041023;
+  font-weight: 700;
+  border-radius: 8px;
+  padding: 0.45rem 0.7rem;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(1.06);
+}
+
+.lesson {
+  grid-column: span 2;
+}
+
+.lesson-content {
+  margin-top: 0.7rem;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.lesson-content article {
+  border: 1px dashed #3a4e9d;
+  border-radius: 8px;
+  padding: 0.6rem;
+  background: rgba(8, 15, 38, 0.7);
+}
+
+.sim-controls {
+  margin-top: 0.7rem;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.sim-result {
+  margin-top: 0.7rem;
+  padding: 0.7rem;
+  border-radius: 8px;
+  border: 1px solid #35509f;
+  background: #0e1737;
+}
+
+.planner #plannerBlocks {
+  margin-top: 0.7rem;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.planner-item,
+.inventory-item {
+  padding: 0.5rem 0.6rem;
+  border: 1px solid #31428a;
+  border-radius: 8px;
+  background: #0e1736;
+}
+
+.inventory {
+  margin-top: 0.7rem;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.students {
+  grid-column: span 2;
+}
+
+.student {
+  border: 1px solid #30418a;
+  border-radius: 10px;
+  padding: 0.75rem;
+  margin-top: 0.7rem;
+  background: #0f1737;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.level {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.xp {
+  margin-top: 0.35rem;
+  color: var(--muted);
+}
+
+.badge-row {
+  margin-top: 0.45rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.badge {
+  font-size: 0.8rem;
+  background: #1f2c65;
+  border: 1px solid #4866d2;
+  border-radius: 999px;
+  padding: 0.2rem 0.5rem;
+}
+
+.controls {
+  margin-top: 0.65rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.5rem;
+  align-items: end;
+}
+
+label {
+  display: grid;
+  gap: 0.25rem;
+  font-size: 0.9rem;
+}
+
+select, input, textarea {
+  border: 1px solid #3b4f9e;
+  background: #09112d;
+  border-radius: 7px;
+  padding: 0.35rem 0.45rem;
+}
+
+@media (max-width: 960px) {
+  .dashboard,
+  .lesson,
+  .students {
+    grid-column: span 1;
+  }
+}

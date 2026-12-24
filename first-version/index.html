@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Robot class, first version - V1</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>Robot class, first version</h1>
+        <p class="subtitle">First-principles robotics for ages 10-15</p>
+      </div>
+      <div class="mode-switch">
+        <label for="deliveryMode">Delivery mode</label>
+        <select id="deliveryMode">
+          <option value="live">Live Class</option>
+          <option value="self">Self-paced</option>
+          <option value="homework">Homework / Revision</option>
+        </select>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="card dashboard">
+        <h2>Class Dashboard</h2>
+        <div class="stats">
+          <div><span id="totalStudents">0</span><small>Students</small></div>
+          <div><span id="completedModules">0</span><small>Completions</small></div>
+          <div><span id="avgCuriosity">0</span><small>Avg Curiosity</small></div>
+          <div><span id="avgTeachback">0</span><small>Avg Teach-back</small></div>
+        </div>
+        <p id="modeHint" class="hint"></p>
+      </section>
+
+      <section class="card">
+        <h2>Learning Quests</h2>
+        <div id="quests" class="quests"></div>
+      </section>
+
+      <section class="card">
+        <h2>Robotics Modules (V1 = 5)</h2>
+        <div id="moduleList" class="grid"></div>
+      </section>
+
+      <section class="card lesson">
+        <h2 id="lessonTitle">Choose a module</h2>
+        <div id="lessonContent" class="lesson-content"></div>
+      </section>
+
+      <section class="card">
+        <h2>Logic Simulator</h2>
+        <p class="hint">Inputs -> Condition -> Output (predict before you test).</p>
+        <div class="sim-controls">
+          <select id="simSensor"></select>
+          <select id="simCondition"></select>
+          <select id="simActuator"></select>
+          <button id="runSim">Run</button>
+        </div>
+        <div id="simResult" class="sim-result"></div>
+      </section>
+
+      <section class="card planner">
+        <h2>Session Planner</h2>
+        <div id="plannerBlocks"></div>
+      </section>
+
+      <section class="card">
+        <h2>Inventory Checklist</h2>
+        <div id="inventoryList" class="inventory"></div>
+      </section>
+
+      <section class="card students">
+        <h2>Student Progress + Gamification</h2>
+        <div id="studentList"></div>
+      </section>
+    </main>
+
+    <template id="moduleTemplate">
+      <article class="module">
+        <h3></h3>
+        <p class="tagline"></p>
+        <p class="mini"></p>
+        <button>Open Module</button>
+      </article>
+    </template>
+
+    <template id="studentTemplate">
+      <article class="student">
+        <div class="row">
+          <h3></h3>
+          <span class="level"></span>
+        </div>
+        <p class="xp"></p>
+        <div class="badge-row"></div>
+        <div class="controls">
+          <label>Module
+            <select class="module-select"></select>
+          </label>
+          <label>Completion %
+            <input class="completion" type="range" min="0" max="100" step="10" />
+          </label>
+          <label>Curiosity (1-5)
+            <input class="curiosity" type="number" min="1" max="5" />
+          </label>
+          <label>Teach-back (1-5)
+            <input class="teachback" type="number" min="1" max="5" />
+          </label>
+          <button class="save-progress">Save Checkpoint</button>
+        </div>
+        <label>Feynman Reflection
+          <textarea class="reflection" rows="2" placeholder="Can the student explain this in simple words?"></textarea>
+        </label>
+      </article>
+    </template>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
